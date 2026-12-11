@@ -27,7 +27,14 @@ CampusCoffeeOrder allows users to create customer orders, manage multiple orders
 
 ## Application Screenshots
 
-Screenshots of the application will be added here.
+### Order Screen
+![Campus Coffee Order Screen](Screenshots/orderscreen.png)
+
+### First Receipt
+![Campus Coffee Receipt](Screenshots/receipt.png)
+
+### Second Receipt
+![Campus Coffee Second Receipt](Screenshots/second%20receipt.png)
 
 ## How to Run
 
